@@ -1,5 +1,5 @@
 const prefix = 'kstati-' + self.registration.scope + '-';
-const cacheName = prefix + '238e4065c4b40bc1';
+const cacheName = prefix + '1be7c0ab6bddb8fd';
 const files = ['index.html', 'manifest.webmanifest', 'icon.svg', 'apple-touch-icon.png']
   .map(path => new URL(path, self.registration.scope).href);
 
